@@ -1,0 +1,21 @@
+header {
+    background: #39FF8B;
+}
+
+
+button {
+    background: yellow;
+    border: solid black;
+    border-width: 1px;
+    border-radius: 3px;
+    margin: 10% 5% 10% 5%;
+}
+
+
+.logo {
+    transform: translateX(-1%);
+    position: inline;
+    inline: 30%;
+    height: 30%;
+    width: 30%;
+}
